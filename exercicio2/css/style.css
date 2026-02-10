@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin-top: 20px;
+}
+
+.quadrado-azul {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quadrado-vermelho {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
